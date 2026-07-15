@@ -11,13 +11,11 @@ def addmultiplenumbers(num):
 def multiplymultiplenumbers(num):
   return math.prod(num)
 
-def isiteven(num):
-  result = num % 2 == 0
-  return result
+def isiteven(num): 
+  return num % 2 == 0
 
 def isitaninteger(num):
-  result = num.is_integer()
-  return result
+  return num.is_integer()
 
 print(addmultiplenumbers([1,2,3]))
 print(multiplymultiplenumbers([2,4]))
