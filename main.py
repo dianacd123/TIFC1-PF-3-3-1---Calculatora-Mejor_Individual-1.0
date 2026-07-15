@@ -3,15 +3,13 @@ import math
 def main():
   print("Hello learners!")
 
-list = []
+num = []
 
-def addmultiplenumbers(list):
-  result = sum(list)
-  return result
+def addmultiplenumbers(num):
+  return sum(num)
 
-def multiplymultiplenumbers(list):
-  result = math.prod(list)
-  return result
+def multiplymultiplenumbers(num):
+  return math.prod(num)
 
 def isiteven(num):
   result = num % 2 == 0
